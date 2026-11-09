@@ -10,7 +10,7 @@ import java.util.List;
 @AllArgsConstructor
 public class Visitor {
     private String name;
-    private String surName;
+    private String surname;
     private List<Book> favoriteBooks;
     private String phone;
     private boolean subscribed;
